@@ -18,7 +18,7 @@ local MAX_TOTAL_TIME = 10
 
 local API_KEY = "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"
 local GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
-local GROQ_MODEL = "llama-3.1-8b-instant"
+local GROQ_MODEL = "openai/gpt-oss-120b"
 
 local function readSavedKey()
 	if type(isfile) == "function" and type(readfile) == "function" then
